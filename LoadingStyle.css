@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+#index {
+  background: linear-gradient(175deg, #705cb9, #43626e);
+}
+
+/* Header */
+header {
+  padding: 15px 50px;
+  background: linear-gradient(155deg,#499ED8, #705cb9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  text-decoration: none;
+  color: #160577;
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #160577;
+  margin-left: 25px;
+}
+a:hover {
+  color: #485005;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #111;
+}
+
+/* Container */
+.loader{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 350px;
+}
+
+/* Squares */
+.loader span{
+    width: 20px;
+    height: 20px;
+    background-color: cyan;
+
+    animation: loading 1s infinite;
+}
+
+/* Different delay for each square */
+.loader span:nth-child(1){
+    animation-delay: 0s;
+}
+
+.loader span:nth-child(2){
+    animation-delay: 0.2s;
+}
+
+.loader span:nth-child(3){
+    animation-delay: 0.4s;
+}
+
+.loader span:nth-child(4){
+    animation-delay: 0.6s;
+}
+
+/* Animation */
+@keyframes loading {
+
+    0%{
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+
+    50%{
+        transform: translateY(-20px);
+        opacity: 1;
+    }
+
+    100%{
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+}
+
+/* the style of the text */
+.text{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.7em;
+    justify-content: center;
+    display: flex;
+    color: rgb(18, 59, 121);
+
+    margin-top: 20px;
+
+}
